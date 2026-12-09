@@ -1,0 +1,20 @@
+<?php
+/** @var \BlueGlobe\Base\Block\Adminhtml\System\Config\ModuleList $block */
+/** @var \Magento\Framework\Escaper $escaper */
+?>
+<table class="admin__table-secondary blueglobe-modules-table">
+    <thead>
+    <tr>
+        <th><?= $escaper->escapeHtml(__('Module')) ?></th>
+        <th><?= $escaper->escapeHtml(__('Version')) ?></th>
+    </tr>
+    </thead>
+    <tbody>
+    <?php foreach ($block->getBlueGlobeModules() as $name => $version): ?>
+        <tr>
+            <td><?= $escaper->escapeHtml($name) ?></td>
+            <td><?= $escaper->escapeHtml($version) ?></td>
+        </tr>
+    <?php endforeach; ?>
+    </tbody>
+</table>

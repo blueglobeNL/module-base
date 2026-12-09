@@ -4,21 +4,20 @@ declare(strict_types=1);
 
 namespace BlueGlobe\Base\Block\Adminhtml\System\Config;
 
-use Magento\Backend\Block\Template;
 use Magento\Backend\Block\Template\Context;
+use Magento\Config\Block\System\Config\Form\Field;
 use Magento\Framework\Data\Form\Element\AbstractElement;
-use Magento\Framework\Data\Form\Element\Renderer\RendererInterface;
 use Magento\Framework\Module\ModuleListInterface;
 
 /**
- * Renders BlueGlobe contact information and the installed BlueGlobe_* modules
+ * Renders the installed BlueGlobe_* modules as a full-width row in a config group
  */
-class GeneralInformation extends Template implements RendererInterface
+class ModuleList extends Field
 {
     /**
      * @var string
      */
-    protected $_template = 'BlueGlobe_Base::system/config/general_information.phtml';
+    protected $_template = 'BlueGlobe_Base::system/config/modules.phtml';
 
     public function __construct(
         Context $context,
@@ -30,20 +29,8 @@ class GeneralInformation extends Template implements RendererInterface
 
     public function render(AbstractElement $element): string
     {
-        return $this->toHtml();
-    }
-
-    public function getContactInformation(): array
-    {
-        return [
-            'Company' => 'BlueGlobe',
-            'Address' => 'Torenallee 42-44 (gebouw Gerard), 5617 BD Eindhoven',
-            'Phone' => '+31 6 17 066 227',
-            'Website' => 'https://www.blueglobe.nl/',
-            'Contact' => 'https://www.blueglobe.nl/contact/',
-            'Chamber of Commerce' => '91804639',
-            'VAT Number' => 'NL865777196B01',
-        ];
+        return '<tr id="row_' . $this->escapeHtmlAttr($element->getHtmlId()) . '">'
+            . '<td colspan="4">' . $this->toHtml() . '</td></tr>';
     }
 
     /**

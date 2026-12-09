@@ -5,7 +5,7 @@
             <resource id="Magento_Backend::admin">
                 <!-- Parent resource for all BlueGlobe_* modules -->
                 <resource id="BlueGlobe_Base::blueglobe_menu" title="BlueGlobe" translate="title" sortOrder="90">
-                    <resource id="BlueGlobe_Base::general_information" title="General Information" translate="title" sortOrder="10"/>
+                    <resource id="BlueGlobe_Base::information" title="Information" translate="title" sortOrder="10"/>
                 </resource>
             </resource>
         </resources>

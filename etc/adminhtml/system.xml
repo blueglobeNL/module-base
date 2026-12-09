@@ -5,13 +5,27 @@
         <tab id="blueglobe" translate="label" class="blueglobe-tab base" sortOrder="200">
             <label>BlueGlobe</label>
         </tab>
-        <section id="blueglobe_general" translate="label" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
-            <label>General Information</label>
+        <section id="blueglobe_information" translate="label" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Information</label>
             <tab>blueglobe</tab>
-            <resource>BlueGlobe_Base::general_information</resource>
+            <resource>BlueGlobe_Base::information</resource>
             <group id="information" translate="label" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
                 <label>BlueGlobe</label>
-                <frontend_model>BlueGlobe\Base\Block\Adminhtml\System\Config\GeneralInformation</frontend_model>
+                <frontend_model>BlueGlobe\Base\Block\Adminhtml\System\Config\Information</frontend_model>
+            </group>
+            <group id="general" translate="label" sortOrder="20" showInDefault="1">
+                <label>General Configuration</label>
+                <field id="sidebar_menu_enabled" translate="label comment" type="select" sortOrder="10" showInDefault="1">
+                    <label>Enable BlueGlobe Sidebar Menu</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>If Yes, the BlueGlobe menu item will be displayed in the admin sidebar. An easy access for BlueGlobe modules and configuration.</comment>
+                </field>
+            </group>
+            <group id="modules" translate="label" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Installed BlueGlobe Modules</label>
+                <field id="list" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <frontend_model>BlueGlobe\Base\Block\Adminhtml\System\Config\ModuleList</frontend_model>
+                </field>
             </group>
         </section>
     </system>

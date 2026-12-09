@@ -7,14 +7,15 @@
              translate="title"
              module="BlueGlobe_Base"
              sortOrder="90"
-             resource="BlueGlobe_Base::blueglobe_menu"/>
-        <add id="BlueGlobe_Base::general_information"
-             title="General Information"
+             resource="BlueGlobe_Base::blueglobe_menu"
+             dependsOnConfig="blueglobe_information/general/sidebar_menu_enabled"/>
+        <add id="BlueGlobe_Base::information"
+             title="Information"
              translate="title"
              module="BlueGlobe_Base"
              sortOrder="10"
              parent="BlueGlobe_Base::blueglobe_menu"
-             action="adminhtml/system_config/edit/section/blueglobe_general"
-             resource="BlueGlobe_Base::general_information"/>
+             action="adminhtml/system_config/edit/section/blueglobe_information"
+             resource="BlueGlobe_Base::information"/>
     </menu>
 </config>

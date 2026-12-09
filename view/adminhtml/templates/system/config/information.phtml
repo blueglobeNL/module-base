@@ -1,0 +1,19 @@
+<?php
+/** @var \BlueGlobe\Base\Block\Adminhtml\System\Config\Information $block */
+/** @var \Magento\Framework\Escaper $escaper */
+?>
+<div class="blueglobe-information">
+    <div class="blueglobe-intro-block">
+        <div class="left">
+            <img class="blueglobe-information-logo"
+                src="<?= $escaper->escapeUrl($block->getViewFileUrl('BlueGlobe_Base::img/blueglobe-logo.png')) ?>"
+                alt="<?= $escaper->escapeHtmlAttr(__('BlueGlobe')) ?>"
+                width="300"
+                height="73"/>
+        </div>
+        <div class="right">
+            <p><strong><?= $escaper->escapeHtml(__('Magento and Hyva specialist based in Eindhoven, The Netherlands.')) ?></strong></p>
+            <p><a href="https://www.blueglobe.nl/contact/" target="_blank"><?= $escaper->escapeHtml(__('Contact us')) ?></a> <?= $escaper->escapeHtml(__('for support, questions or new requests.')) ?></p>
+        </div>
+    </div>
+</div>

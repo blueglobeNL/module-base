@@ -1,0 +1,40 @@
+/* Icon for the BlueGlobe main menu item */
+.admin__menu .item-blueglobe-menu > a:before {
+    content: '';
+    display: block;
+    width: 2.2rem;
+    height: 2.2rem;
+    margin: 0 auto .3rem;
+    background: url('../img/blueglobe-icon.svg') no-repeat center / contain;
+    border-radius: 50%;
+}
+
+/* Logo before the BlueGlobe tab in Stores > Configuration, as background so the title keeps its height */
+.admin__page-nav.blueglobe-tab .admin__page-nav-title {
+    padding-left: 4.6rem;
+    background-image: url('../img/blueglobe-icon.svg') !important;
+    background-repeat: no-repeat !important;
+    background-position: 1.8rem center !important;
+    background-size: 2rem !important;
+}
+
+.blueglobe-general-information {
+    margin-bottom: 3rem;
+}
+
+.blueglobe-general-information-logo {
+    display: block;
+    width: 30rem;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 2rem;
+}
+
+.blueglobe-general-information table {
+    max-width: 70rem;
+    margin-bottom: 2rem;
+}
+
+.blueglobe-general-information th {
+    width: 25rem;
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <!-- Main menu for all BlueGlobe_* modules, add items with parent="BlueGlobe_Base::blueglobe_menu" -->
+        <add id="BlueGlobe_Base::blueglobe_menu"
+             title="BlueGlobe"
+             translate="title"
+             module="BlueGlobe_Base"
+             sortOrder="90"
+             resource="BlueGlobe_Base::blueglobe_menu"/>
+        <add id="BlueGlobe_Base::general_information"
+             title="General Information"
+             translate="title"
+             module="BlueGlobe_Base"
+             sortOrder="10"
+             parent="BlueGlobe_Base::blueglobe_menu"
+             action="adminhtml/system_config/edit/section/blueglobe_general"
+             resource="BlueGlobe_Base::general_information"/>
+    </menu>
+</config>

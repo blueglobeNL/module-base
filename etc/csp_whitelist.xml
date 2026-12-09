@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<csp_whitelist xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Csp:etc/csp_whitelist.xsd">
+    <policies>
+        <policy id="script-src">
+            <values>
+                <value id="googleapis-script" type="host">*.googleapis.com</value>
+            </values>
+        </policy>
+        <policy id="connect-src">
+            <values>
+                <value id="googleapis-connect" type="host">*.googleapis.com</value>
+            </values>
+        </policy>
+        <policy id="style-src">
+            <values>
+                <value id="googleapis-style" type="host">*.googleapis.com</value>
+            </values>
+        </policy>
+        <policy id="img-src">
+            <values>
+                <value id="googlenl-img" type="host">*.google.nl</value>
+            </values>
+        </policy>
+    </policies>
+</csp_whitelist>

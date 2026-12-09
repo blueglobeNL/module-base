@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny-ps" viewBox="130 130 820 820">
+  <title id="title">BlueGlobe-logo</title>
+  <desc id="desc">Blauwgroen rond logo met een donkerblauwe ring in het midden.</desc>
+  <defs>
+    <linearGradient id="outer-gradient" x1="242" y1="218" x2="838" y2="862" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#006b8a"/>
+      <stop offset="1" stop-color="#badecb"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1080" height="1080" fill="#fff"/>
+
+  <!-- Upper-right segment of the outer ring -->
+  <path fill="url(#outer-gradient)" d="M351 218 A372 372 0 0 1 838 763 L838 540 A298 298 0 0 0 351 309 Z"/>
+
+  <!-- Lower-left segment of the outer ring -->
+  <path fill="url(#outer-gradient)" d="M242 316 A372 372 0 0 0 729 861 L729 770 A298 298 0 0 1 242 540 Z"/>
+
+  <!-- Central ring -->
+  <path fill="#173051" fill-rule="evenodd" d="M540 352 A188 188 0 1 1 540 728 A188 188 0 1 1 540 352 M540 426 A114 114 0 1 0 540 654 A114 114 0 1 0 540 426"/>
+</svg>

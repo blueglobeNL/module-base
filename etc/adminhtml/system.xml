@@ -2,7 +2,7 @@
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
     <system>
         <!-- Configuration tab for all BlueGlobe_* modules, add sections with <tab>blueglobe</tab> -->
-        <tab id="blueglobe" translate="label" sortOrder="90" class="blueglobe-tab">
+        <tab id="blueglobe" translate="label" class="blueglobe-tab base" sortOrder="200">
             <label>BlueGlobe</label>
         </tab>
         <section id="blueglobe_general" translate="label" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">

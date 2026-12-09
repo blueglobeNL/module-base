@@ -1,25 +1,57 @@
 <?xml version="1.0"?>
-<csp_whitelist xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Csp:etc/csp_whitelist.xsd">
+<csp_whitelist xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Csp/etc/csp_whitelist.xsd">
     <policies>
         <policy id="script-src">
             <values>
-                <value id="googleapis-script" type="host">*.googleapis.com</value>
-            </values>
-        </policy>
-        <policy id="connect-src">
-            <values>
-                <value id="googleapis-connect" type="host">*.googleapis.com</value>
+                <value id="gstatic" type="host">*.gstatic.com</value>
+                <value id="newrelic" type="host">*.newrelic.com</value>
+                <value id="google" type="host">*.google.com</value>
+                <value id="gtm" type="host">*.googletagmanager.com</value>
+                <value id="cloudflare" type="host">*.cloudflare.com</value>
+                <value id="fontawesome" type="host">*.fontawesome.com</value>
+                <value id="batbing-script" type="host">bat.bing.com</value>
+                <value id="clarity-script" type="host">*.clarity.ms</value>
             </values>
         </policy>
         <policy id="style-src">
             <values>
-                <value id="googleapis-style" type="host">*.googleapis.com</value>
+                <value id="googleapis" type="host">*.googleapis.com</value>
+                <value id="gstatic" type="host">*.gstatic.com</value>
+                <value id="fontawesome" type="host">*.fontawesome.com</value>
+                <value id="cloudflare" type="host">*.cloudflare.com</value>
             </values>
         </policy>
         <policy id="img-src">
             <values>
+                <value id="data" type="host">'self' data:</value>
+                <value id="cloudflare" type="host">*.cloudflare.com</value>
                 <value id="googlenl-img" type="host">*.google.nl</value>
+                <value id="batbing-img" type="host">bat.bing.com</value>
+                <value id="batbingnet-img" type="host">bat.bing.net</value>
             </values>
+        </policy>
+        <policy id="font-src">
+            <values>
+                <value id="gstatic" type="host">*.gstatic.com</value>
+                <value id="fontawesome" type="host">use.fontawesome.com</value>
+                <value id="data" type="host">data:</value>
+            </values>
+        </policy>
+        <policy id="connect-src">
+            <values>
+                <value id="batbing-connect" type="host">bat.bing.com</value>
+                <value id="batbingnet-connect" type="host">bat.bing.net</value>
+                <value id="googlenl-connect" type="host">*.google.nl</value>
+                <value id="clarity-connect" type="host">*.clarity.ms</value>
+                <value id="connect-googleapis" type="host">*.googleapis.com</value>
+            </values>
+        </policy>
+        <policy id="frame-src">
+            <values>
+                <value id="youtube-frame" type="host">*.youtube.com</value>
+                <value id="google-frame" type="host">*.google.com</value>
+                <value id="gtm-frame" type="host">*.googletagmanager.com</value>
+    	    </values>
         </policy>
     </policies>
 </csp_whitelist>
